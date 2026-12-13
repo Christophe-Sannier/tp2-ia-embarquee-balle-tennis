@@ -8,9 +8,9 @@ Détecter une balle de tennis dans une image ou une vidéo avec un réseau de ne
 
 ## Contenu du dépôt
 
-- `rapport/` : rapport du TP (source LaTeX et PDF, 5 pages).
-- `notebooks/` : notebooks Google Colab d'entraînement et de détection sur vidéo.
-- `modeles/` : poids entraînés (`best.pt`) et exports ONNX (`best.onnx`).
+- `rapport_tp2_v2.pdf` : rapport du TP (5 pages).
+- `algo1/` : notebooks d'entraînement et de détection de l'Algo 1, et son modèle exporté (`best_algo1.onnx`).
+- `algo2/` : notebooks d'entraînement et de détection de l'Algo 2 (modèle retenu), ses poids (`best.pt`) et son export (`best.onnx`).
 
 ## Méthode
 
